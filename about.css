@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.contener{
+    width: 90%;
+    margin: auto;
+}
+header{
+    background-image: url(T_img/about.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-size:100% 100% ;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    font-size: 25px;
+    background-color: white;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav a{
+    padding: 15px 20px;
+    color: black;
+}
+
+
+/* Foter */
+footer{
+    color: white;
+    background-color: #295943;
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+footer>div{
+    display: flex;
+    justify-content: space-between;
+}
+footer h1,h2{
+    margin-bottom: 20px;
+}
+footer li{
+    margin: 15px 0px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cantener{
+    width: 80%;
+    margin: auto;
+}
+.why{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 30px;
+    padding-top: 50px;
+}
+.why_1 h1{
+    padding-bottom: 10px;
+    font-weight: 100;
+}
+/* ----------------------------------- */
+.About{
+    display: flex;
+    justify-content: space-evenly;
+}
+.About_info h1{
+    font-family: sans-serif;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-top: 100px;
+}
+.About_info p{
+    width: 80%;
+    line-height: 30px;
+    text-align: justify;
+}
+/* -------------------------------------- */
+.boxs{
+    display: flex;
+    justify-content: space-evenly;
+}
+.our{
+    margin-left: 90px;
+}
+.box1 img{
+    padding-bottom: 10px;
+}
+.box1 h3{
+    padding-bottom: 5px;
+}
+/*-----------------------------------------*/

@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.contenr{
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ------------------------------------------ */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.contener{
+    width: 90%;
+    margin: auto;
+}
+header{
+    background-image: url(T_img/News.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-size:100% 100% ;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    font-size: 25px;
+    background-color: white;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav a{
+    padding: 15px 20px;
+    color: black;
+}
+/* ------------------------------------------- */
+.content{
+    background-image: url(img_from_travelaje/Mask\ group\ \(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 45vh;    
+}
+.content_in>h1{
+    color: white;
+    font-size: 50px;
+    padding: 300px 0px 0px 0px;
+}
+/* ------------------------------------------ */
+.h1{
+    color: #3D3E48;
+    font-weight: 500;
+    text-align: center;
+    padding-top: 80px;
+}
+.p{
+    color: #3D3E48;
+    padding: 15px 0px 0px 0px ;
+    text-align: center;
+}
+/* ------------------------------------------ */
+.body_nav{
+    text-align: center;
+    padding-top: 50px;
+}
+.body_nav>ul>li{
+    display: inline-block;
+    padding: 0px 40px;
+}
+.body_nav>ul>li>a{
+    color: #3D3E48;
+    font-weight: 600;
+    font-size: 20px;
+}
+.body_nav>ul>li:hover{
+    background-color: #43B97F;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+
+    a{
+        color: white;
+ 
+    }
+}
+/* ---------------------------------------- */
+.body1dan1{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.all{
+    margin-bottom: 30px;
+}
+.all>p{
+    color: #000000;
+    font-size: 25px;
+    padding: 10px 0px;
+}
+.all>h4{
+    color: #3D3E48;
+    font-weight: 500;
+}
+/* ------------------------------------------ */
+footer{
+    color: white;
+    background-color: #295943;
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+footer>div{
+    display: flex;
+    justify-content: space-between;
+}
+footer h1,h2{
+    margin-bottom: 20px;
+}
+footer li{
+    margin: 15px 0px;
+}
